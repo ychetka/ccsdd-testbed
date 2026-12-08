@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>markdown-stats</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>markdown-stats</h1>
+  <span id="health" class="badge">…</span>
+</header>
+
+<section class="controls">
+  <label>Server path
+    <input id="path" type="text" value="." placeholder="file or directory">
+  </label>
+  <button id="analyze">Analyze</button>
+  <label class="upload">or upload .md
+    <input id="file" type="file" accept=".md,.markdown,.mdown,.mkd">
+  </label>
+</section>
+
+<section id="totals" class="totals"></section>
+
+<section>
+  <h2>Size distribution (bytes)</h2>
+  <div id="chart" class="chart"></div>
+</section>
+
+<section>
+  <h2>Files</h2>
+  <table id="files">
+    <thead>
+      <tr>
+        <th>File</th><th>Bytes</th><th>Lines</th><th>Words</th>
+        <th>H1</th><th>H2</th><th>H3</th><th>H4+</th>
+        <th>Links</th><th>Code blocks</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
