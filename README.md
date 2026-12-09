@@ -1,3 +1,1 @@
-# ccsdd-testbed
-x
-y
+# seed repo for alpha
